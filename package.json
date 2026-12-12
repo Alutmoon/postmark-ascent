@@ -1,0 +1,1 @@
+{"description":"Postmark Ascent — a sky-post roguelike deckbuilder in the browser","engines":{"node":">=22.18"},"license":"MIT","name":"postmark-ascent","private":true,"scripts":{"hand-in":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
